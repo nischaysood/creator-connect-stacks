@@ -1,0 +1,16 @@
+
+[project]
+name = "creator-connect"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+[contracts.creator-connect]
+path = "contracts/creator-connect.clar"
+clarity_version = 2
+[repl.analysis]
+passes = ["check_checker"]
+
+[repl.analysis.check_checker]
+strict = false
+trusted_principals = ["ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM"]
